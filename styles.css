@@ -1,2 +1,73 @@
 
 /* Your CSS Code here. */
+body {
+      margin: 0;
+      background: #222;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .player {
+      max-width: 750px;
+      border: 2px solid #444;
+      background: #000;
+      position: relative;
+    }
+
+    .player__video {
+      width: 100%;
+      display: block;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+      background: rgba(0,0,0,0.7);
+    }
+
+    .progress {
+      flex: 1;
+      background: #555;
+      height: 5px;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .progress__filled {
+      width: 0%;
+      background: #ff9800;
+      height: 100%;
+      flex: 0;
+    }
+
+    .player__button {
+      font-size: 20px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      color: #fff;
+    }
+
+    input[type="range"] {
+      cursor: pointer;
+    }
+
+    button {
+      cursor: pointer;
+      padding: 5px 10px;
+      background: #444;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+    }
+
+    button:hover {
+      background: #666;
+    }
